@@ -1,0 +1,10 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: a3e1a93
+_src_path: /home/leon/Documents/Projekty/XFileConverter/xfc-module-template
+author: XFileConverter contributors
+core_requirement: '>=0.1,<1'
+description: 'Internal raster image format (xfc/raster): pixel buffers plus image
+    metadata'
+kind: format
+license: MIT
+name: raster
