@@ -42,10 +42,11 @@ platforms = ["linux", "macos", "windows"]
 id = "xfc/raster"
 internal = true
 version = 1
-label = "Internal raster image format (xfc/raster): pixel buffers plus image metadata"
-# The class that carries this format between processes, with __xfc_dump__() and
-# __xfc_load__(meta, buffers); see xfc-core's DESIGN.md.
-# api = "xfc_format_raster.api:Raster"
+label = "Raster image (internal)"
+category = "image"
+# The class that carries this format between processes (__xfc_dump__ / __xfc_load__).
+api = "xfc_format_raster:Raster"
+features = ["alpha", "animation", "icc", "exif", "xmp", "high-bit-depth"]
 
 # Persistent per-module settings, stored in <root>/config/fmt.raster.toml.
 # [tool.xfc.config]
