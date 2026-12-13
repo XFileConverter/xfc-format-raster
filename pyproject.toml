@@ -16,6 +16,7 @@ Repository = "https://github.com/XFileConverter/xfc-format-raster"
 [dependency-groups]
 dev = [
     "pytest>=8",
+    "ruff",
     "xfc-core",  # provided by the manager at runtime; installed here only for development
 ]
 
