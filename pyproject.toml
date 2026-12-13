@@ -37,7 +37,7 @@ kind = "format"
 platforms = ["linux", "macos", "windows"]
 
 [tool.xfc.requires]
-"xfc.core" = ">=0.1,<1"
+"xfc.core" = ">=1.0,<2"
 
 [[tool.xfc.formats]]
 id = "xfc/raster"

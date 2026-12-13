@@ -90,8 +90,8 @@ wheels = [
 
 [[package]]
 name = "xfc-core"
-version = "0.1.0"
-source = { git = "https://github.com/XFileConverter/xfc-core?branch=main#d5a9884748123da761e0bd6392c819797ff3a571" }
+version = "1.0.0"
+source = { git = "https://github.com/XFileConverter/xfc-core?branch=main#1ca627892b1e807dda9a2269dc8afbfb0cccdb22" }
 
 [[package]]
 name = "xfc-format-raster"
